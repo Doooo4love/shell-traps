@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shell-traps"
+version = "0.1.0"
+description = "Scan shell scripts for the mistakes that don't error, they just do something else"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[project.scripts]
+shell-traps = "shell_traps.cli:main"
+
+[tool.setuptools]
+packages = ["shell_traps"]
